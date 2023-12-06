@@ -8,6 +8,8 @@ ESLs are not supported in VR. This is a page to aggregate data for VR for any at
 
 1.5.97 address for `.esl`: `141632ac8`
 
+TESFile->smallFileCompileIndex looks to be just padding in VR. We can treat `TESFile` as the SE version and we likely won't overwrite any actual data
+
 Address:
 
 |Name|SSE|VR|Notes|
