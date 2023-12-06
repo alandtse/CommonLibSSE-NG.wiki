@@ -13,5 +13,6 @@ Address:
 |Name|SSE|VR|Notes|
 | ----------- | ----------- | ----------- | ----------- |
 |PluginLoader?|14050eea0|14051dc00||
+|LoadPluginBSA|140173BD0|140184360||
 |TESDataHandler::ctor|140166D80|1401774C0 |functions relevant for forms/formIDs/etc.|
 
