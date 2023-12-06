@@ -15,6 +15,7 @@ Address:
 |Name|SSE|VR|Notes|
 | ----------- | ----------- | ----------- | ----------- |
 |bool TESFile::IsESL_14017E160 (TESFile * param_1)|14017E160|||
+|void TESFile::AdjustFormIDFileIndex (TESFile * a_this, uint * a_formid)|14017e180|||
 |bool TESFile::SetCompileIndex_14017C63 (TESFile * a_file, int a_index)|14017C63|14018C480||
 |PluginLoader?|14050eea0|14051dc00||
 |LoadPluginBSA|140173BD0|140184360||
