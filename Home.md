@@ -8,6 +8,10 @@ ESLs are not supported in VR. This is a page to aggregate data for VR for any at
 
 1.5.97 address for `.esl`: `141632ac8`
 
-TESDataHandler functions relevant for forms/formIDs/etc.:
+Address:
 
-ctor: 140166D80 SE, 1401774C0 VR
+|Name|SSE|VR|Notes|
+| ----------- | ----------- | ----------- | ----------- |
+|PluginLoader?|14050eea0|14051dc00||
+|TESDataHandler::ctor|140166D80|1401774C0 |functions relevant for forms/formIDs/etc.|
+
