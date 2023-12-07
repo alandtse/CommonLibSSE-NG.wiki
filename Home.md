@@ -32,6 +32,9 @@ Functions we should modify:
 |sub_1401831F0||1401831F0|ASM replace 0x807-852. Jmp to function to add TESFile the way SSE does (ESP/ESL split)
 |TESFile::GetCompileIndex_14018C470||14018C470|Seems used for File checking/form ID setting. Fixes uses of this!
 |TESFile * [TESNPC::GetFaceTint](#tesnpcgetfacetint) (TESNPC * a_this, undefined8 param_2, undefined8 param_3)|1403602b0|14036fb70|Uses TESFile::IsESL, but SSE test looks unused? 
+|bool TESNPC::GenerateFaceGenData(#tesnpcgeneratefacegendata) (TESNPC * a_this, undefined8 param_2)|140363210|14036fb70|Uses TESFile::IsESL, but similar to GetFaceTint test appears unused?
+
+
 
 # Specific function discussion
 
@@ -73,4 +76,44 @@ VR:
   }
   return (TESFile *)0x0;
 }
+```
+
+## TESNPC::GenerateFaceGenData
+SSE
+
+```cpp
+  if (file != (TESFile *)0x0) {
+    TESFile::IsESL_14017E160((TESFile *)file);
+    f_snprintf_1401423D0
+              (param_2,(char *)0x104,
+               "Meshes\\Actors\\Character\\FaceGenData\\FaceGeom\\%s\\%08X.NIF",file->Name_58);
+    return true;
+  }
+  return false;
+```
+
+```asm
+                             LAB_14036327d                                   XREF[1]:     14036326b(j)  
+       14036327d 8b 5b 14        MOV        EBX,dword ptr [RBX + 0x14]
+       140363280 48 8b c8        MOV        a_this,file
+       140363283 e8 d8 ae        CALL       TESFile::IsESL_14017E160                         bool IsESL_14017E160(TESFile * a
+                 e1 ff
+       140363288 84 c0           TEST       isESL,isESL
+       14036328a 4c 8d 4f 58     LEA        R9,[RDI + 0x58]
+       14036328e b9 ff ff        MOV        a_this,0xffffff
+                 ff 00
+       140363293 4c 8d 05        LEA        R8,[s_Meshes\Actors\Character\FaceGenD_1415a05   = "Meshes\\Actors\\Character\\Fa
+                 56 d3 23 01
+```
+
+VR:
+
+```cpp
+  if (pTVar3 == (TESFile *)0x0) {
+    return false;
+  }
+  f_snprintf_1401423D0
+            (param_2,(char *)0x104,"Meshes\\Actors\\Character\\FaceGenData\\FaceGeom\\%s\\%08X.NIF",
+             pTVar3->Name_58);
+  return true;
 ```
