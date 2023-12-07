@@ -35,8 +35,13 @@ Functions we should modify:
 |bool [TESNPC::GenerateFaceGenData](#tesnpcgeneratefacegendata) (TESNPC * a_this, undefined8 param_2)|140363210|140372b30|Uses TESFile::IsESL, but similar to GetFaceTint test appears unused?
 |void FUN_14038dcb0 (longlong param_1, char * param_2, TESForm__VFTable * param_3, TESForm * param_4)|14038dcb0|14039d660|Uses TESFile::IsESL, but SSE test looks unused? 
 |bool TESDataHandler::FUN_1401703f0 (TESDataHandler * a_this, TESFile * a_file, bool a_isFirstPlugin, TESWorldSpace * a_worldspace)|14038dcb0|140180b80|Uses TESFile::AdjustFormIDFileIndex
+|bool TESFile::FUN_14017ed70 (TESFile * param_1)|14017ed70|14018ead0|Uses TESFile::AdjustFormIDFileIndex
+|void FUN_1401957e0(uint *form_id,TESFile *param_2)|1401957e0|1401a5510|Uses TESFile::AdjustFormIDFileIndex
+|uint TESFile::FUN_14057cc20 (TESFile * param_1, uint param_2)|14057cc20||Uses TESFile::AdjustFormIDFileIndex
+|TESForm * papyrus__Game::GetFormFromFile_140972E10 (undefined8 a_vm, undefined4 a_stackID, undefined8 param_3, uint a_formid, char * a_modname)|140972e10|1409acca0|Uses TESFile::AdjustFormIDFileIndex
 
 # Specific function discussion
+
 
 ## TESNPC::GetFaceTint
 Compare SSE vs VR
