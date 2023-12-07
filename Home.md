@@ -25,7 +25,7 @@ Address:
 Functions we should modify:
 |Name|SSE|VR|Modification treatment|
 | ----------- | ----------- | ----------- | ----------- |
-|TESDataHandler::sub_14017EFF0|14016E660|14017EFF0|Replace entire function with SSE or near SSE equivalent
+|TESDataHandler::sub_14017EFF0|14016E660|14017EFF0|ASM hook 5 spots where loadedmods is used, replace with `TESFileCollection`
 |TESDataHandler::AddFile||14017EFF0|Replace entire function with SSE or near SSE equivalent
 |sub_1401831F0||1401831F0|ASM replace 0x807-852. Jmp to function to add TESFile the way SSE does (ESP/ESL split)
 
