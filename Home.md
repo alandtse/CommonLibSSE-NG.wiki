@@ -20,7 +20,7 @@ Address:
 |PluginLoader?|14050eea0|14051dc00||
 |LoadPluginBSA|140173BD0|140184360||
 |TESDataHandler::ctor|140166D80|1401774C0 |functions relevant for forms/formIDs/etc.|
-|TESDataHandler::sub_14017EFF0|14016E660|14017EFF0|DataHandler->LoadingFiles set to true AND false here. offset 0x14A seems to be where masters are set above regular files. loadedModCount reset if a_unk is true, maybe this is where the plugins are parsed/loaded?
+|TESDataHandler::CompileFiles_14017EFF0|14016E660|14017EFF0|DataHandler->LoadingFiles set to true AND false here. offset 0x14A seems to be where masters are set above regular files. loadedModCount reset if a_unk is true, maybe this is where the plugins are parsed/loaded?
 |iFormsLoaded|141EC3B60|141F889C0|
 
 Functions we should modify:
