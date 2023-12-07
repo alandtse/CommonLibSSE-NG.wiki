@@ -22,3 +22,10 @@ Address:
 |TESDataHandler::ctor|140166D80|1401774C0 |functions relevant for forms/formIDs/etc.|
 |TESDataHandler::sub_14017EFF0|14016E660|14017EFF0|DataHandler->LoadingFiles set to true AND false here. offset 0x14A seems to be where masters are set above regular files. loadedModCount reset if a_unk is true, maybe this is where the plugins are parsed/loaded?
 
+Functions we should modify:
+|Name|SSE|VR|Modification treatment|
+| ----------- | ----------- | ----------- | ----------- |
+|TESDataHandler::sub_14017EFF0|14016E660|14017EFF0|Replace entire function with SSE or near SSE equivalent
+|TESDataHandler::AddFile||14017EFF0|Replace entire function with SSE or near SSE equivalent
+|sub_1401831F0||1401831F0|ASM replace 0x807-852. Jmp to function to add TESFile the way SSE does (ESP/ESL split)
+
