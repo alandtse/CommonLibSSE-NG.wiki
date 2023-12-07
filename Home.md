@@ -4,6 +4,8 @@ Welcome to the CommonLibVR wiki!
 
 ESLs are not supported in VR. This is a page to aggregate data for VR for any attempts to add it.
 
+[Want to help?](https://github.com/Nightfallstorm/SkyrimVRESL/issues/1)
+
 [AFKMods discussion](https://discord.com/channels/341090804611285003/981447056507953192/1181808336765734972)
 
 1.5.97 address for `.esl`: `141632ac8`
