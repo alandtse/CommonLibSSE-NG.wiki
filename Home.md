@@ -21,5 +21,5 @@ Address:
 |LoadPluginBSA|140173BD0|140184360||
 |TESDataHandler::ctor|140166D80|1401774C0 |functions relevant for forms/formIDs/etc.|
 |TESDataHandler::sub_14017EFF0|14016E660|14017EFF0|DataHandler->LoadingFiles set to true AND false here.
-|TESDataHandler::sub_14017EFF0||14017EFF0|offset 0x14A seems to be where masters are set above regular files
+|TESDataHandler::sub_14017EFF0(TESDataHandler*, bool a_unk)||14017EFF0|offset 0x14A seems to be where masters are set above regular files. loadedModCount reset if a_unk is true, maybe this is where the plugins are parsed/loaded?
 
