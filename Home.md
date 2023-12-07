@@ -14,6 +14,7 @@ Address:
 
 |Name|SSE|VR|Notes|
 | ----------- | ----------- | ----------- | ----------- |
+|void TESFile::AdjustFormIDFileIndex(TESFile *a_this,uint *a_formid)|14017e180||Used to set formids for ESL files; need in VR|
 |bool TESFile::IsESL_14017E160 (TESFile * param_1)|14017E160|||
 |void TESFile::AdjustFormIDFileIndex (TESFile * a_this, uint * a_formid)|14017e180|||
 |bool TESFile::SetCompileIndex_14017C63 (TESFile * a_file, int a_index)|14017C63|14018C480||
