@@ -12,7 +12,7 @@ ESLs are not supported in VR. This is a page to aggregate data for VR for any at
 
 TESFile->smallFileCompileIndex looks to be just padding in VR. We can treat `TESFile` as the SE version and we likely won't overwrite any actual data
 
-Address:
+Potentially relevant functions:
 
 |Name|SSE|VR|Notes|
 | ----------- | ----------- | ----------- | ----------- |
