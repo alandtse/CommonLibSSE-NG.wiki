@@ -6,7 +6,7 @@ ESLs are not supported in VR. This is a page to aggregate data for VR for any at
 
 [Want to help?](https://github.com/Nightfallstorm/SkyrimVRESL/issues/1)
 
-[AFKMods discussion](https://discord.com/channels/341090804611285003/981447056507953192/1181808336765734972)
+[AFKMods discussion on ESL/ESP difference](https://www.afkmods.com/index.php?/topic/5079-plugin-files-and-you-esmeslesp/)
 
 1.5.97 address for `.esl`: `141632ac8`
 
