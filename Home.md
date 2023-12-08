@@ -44,6 +44,7 @@ Functions we should modify:
 |BGSSaveGameBuffer::sub_140585580|14057DDE0|140585580|Treat as SE, loop through regular files first, then small files afterwards and save their count/names|
 |sub_1404B80A0|1404A8090|1404B80A0|Use only regular files in loop, ESLs ignored here in SE for some reason|
 |sub_140585640|14057DF20|140585640|Loads and checks file names. Use handler->files instead of handler->loadedMods|
+|TESFile * TESFile::FUN_14017f2d0 (TESFile * param_1, undefined4 param_2)|14017f2d0|14018f060|Copies a_this_00->SmallFileCompileIndex_47A = param_1->SmallFileCompileIndex_47A in SSE
 
 # Specific function discussion
 
