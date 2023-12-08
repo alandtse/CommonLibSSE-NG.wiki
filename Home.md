@@ -27,21 +27,22 @@ Potentially relevant functions:
 |TESDataHandler::ConstructObjectList_140180870|1401700E0|140180870|Named from FO4
 
 Functions we should modify:
-|Name|SSE|VR|Modification treatment|
-| ----------- | ----------- | ----------- | ----------- |
-|TESDataHandler::sub_14017EFF0|14016E660|14017EFF0|ASM hook 5 spots where loadedmods is used, replace with `TESFileCollection`
-|TESDataHandler::AddFile||14017EFF0|Replace entire function with SSE or near SSE equivalent; uses TESFile::IsESL
-|sub_1401831F0||1401831F0|ASM replace 0x807-852. Jmp to function to add TESFile the way SSE does (ESP/ESL split)
-|TESFile::GetCompileIndex_14018C470||14018C470|Seems used for File checking/form ID setting. Fixes uses of this!
-|TESFile * [TESNPC::GetFaceTint](#tesnpcgetfacetint) (TESNPC * a_this, undefined8 param_2, undefined8 param_3)|1403602b0|14036fb70|Uses TESFile::IsESL, but SSE test looks unused? 
-|bool [TESNPC::GenerateFaceGenData](#tesnpcgeneratefacegendata) (TESNPC * a_this, undefined8 param_2)|140363210|140372b30|Uses TESFile::IsESL, but similar to GetFaceTint test appears unused?
-|void FUN_14038dcb0 (longlong param_1, char * param_2, TESForm__VFTable * param_3, TESForm * param_4)|14038dcb0|14039d660|Uses TESFile::IsESL, but SSE test looks unused? 
-|bool TESDataHandler::FUN_1401703f0 (TESDataHandler * a_this, TESFile * a_file, bool a_isFirstPlugin, TESWorldSpace * a_worldspace)|14038dcb0|140180b80|Uses TESFile::AdjustFormIDFileIndex
-|bool TESFile::FUN_14017ed70 (TESFile * param_1)|14017ed70|14018ead0|Uses TESFile::AdjustFormIDFileIndex
-|void FUN_1401957e0(uint *form_id,TESFile *param_2)|1401957e0|1401a5510|Uses TESFile::AdjustFormIDFileIndex
-|uint TESFile::FUN_14057cc20 (TESFile * param_1, uint param_2)|14057cc20||Uses TESFile::AdjustFormIDFileIndex
-|TESForm * papyrus__Game::GetFormFromFile_140972E10 (undefined8 a_vm, undefined4 a_stackID, undefined8 param_3, uint a_formid, char * a_modname)|140972e10|1409acca0|Uses TESFile::AdjustFormIDFileIndex
-|BGSSaveGameBuffer::sub_140585580|14057DDE0|140585580|Treat as SE, loop through regular files first, then small files afterwards and save their count/names
+|Name|SSE|VR|Modification treatment|isCompleted|
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+|TESDataHandler::sub_14017EFF0|14016E660|14017EFF0|ASM hook 5 spots where loadedmods is used, replace with `TESFileCollection`|
+|TESDataHandler::AddFile||14017EFF0|Replace entire function with SSE or near SSE equivalent; uses TESFile::IsESL|
+|sub_1401831F0||1401831F0|ASM replace 0x807-852. Jmp to function to add TESFile the way SSE does (ESP/ESL split)|
+|TESFile::GetCompileIndex_14018C470||14018C470|Seems used for File checking/form ID setting. Fixes uses of this!|
+|TESFile * [TESNPC::GetFaceTint](#tesnpcgetfacetint) (TESNPC * a_this, undefined8 param_2, undefined8 param_3)|1403602b0|14036fb70|Uses TESFile::IsESL, but SSE test looks unused? |
+|bool [TESNPC::GenerateFaceGenData](#tesnpcgeneratefacegendata) (TESNPC * a_this, undefined8 param_2)|140363210|140372b30|Uses TESFile::IsESL, but similar to GetFaceTint test appears unused?|
+|void FUN_14038dcb0 (longlong param_1, char * param_2, TESForm__VFTable * param_3, TESForm * param_4)|14038dcb0|14039d660|Uses TESFile::IsESL, but SSE test looks unused? |
+|bool TESDataHandler::FUN_1401703f0 (TESDataHandler * a_this, TESFile * a_file, bool a_isFirstPlugin, TESWorldSpace * a_worldspace)|14038dcb0|140180b80|Uses TESFile::AdjustFormIDFileIndex|
+|bool TESFile::FUN_14017ed70 (TESFile * param_1)|14017ed70|14018ead0|Uses TESFile::AdjustFormIDFileIndex|
+|void FUN_1401957e0(uint *form_id,TESFile *param_2)|1401957e0|1401a5510|Uses TESFile::AdjustFormIDFileIndex|
+|uint TESFile::FUN_14057cc20 (TESFile * param_1, uint param_2)|14057cc20||Uses TESFile::AdjustFormIDFileIndex|
+|TESForm * papyrus__Game::GetFormFromFile_140972E10 (undefined8 a_vm, undefined4 a_stackID, undefined8 param_3, uint a_formid, char * a_modname)|140972e10|1409acca0|Uses TESFile::AdjustFormIDFileIndex|
+|BGSSaveGameBuffer::sub_140585580|14057DDE0|140585580|Treat as SE, loop through regular files first, then small files afterwards and save their count/names|
+|sub_1404B80A0|1404A8090|1404B80A0|Use only regular files in loop, ESLs ignored here in SE for some reason|
 
 # Specific function discussion
 
