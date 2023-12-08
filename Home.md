@@ -41,7 +41,7 @@ Functions we should modify:
 |void FUN_1401957e0(uint *form_id,TESFile *param_2)|1401957e0|1401a5510|Uses TESFile::AdjustFormIDFileIndex
 |uint TESFile::FUN_14057cc20 (TESFile * param_1, uint param_2)|14057cc20||Uses TESFile::AdjustFormIDFileIndex
 |TESForm * papyrus__Game::GetFormFromFile_140972E10 (undefined8 a_vm, undefined4 a_stackID, undefined8 param_3, uint a_formid, char * a_modname)|140972e10|1409acca0|Uses TESFile::AdjustFormIDFileIndex
-|BGSSaveGameBuffer::sub_140585580|14057DDE0|140585580|Game saves the filenames of loaded mods in VR. In SE, it saves regular filenames first, then small files filenames
+|BGSSaveGameBuffer::sub_140585580|14057DDE0|140585580|Treat as SE, loop through regular files first, then small files afterwards and save their count/names
 
 # Specific function discussion
 
