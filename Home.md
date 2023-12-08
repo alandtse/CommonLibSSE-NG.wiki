@@ -43,7 +43,7 @@ Functions we should modify:
 |TESForm * papyrus__Game::GetFormFromFile_140972E10 (undefined8 a_vm, undefined4 a_stackID, undefined8 param_3, uint a_formid, char * a_modname)|140972e10|1409acca0|Uses TESFile::AdjustFormIDFileIndex|
 |BGSSaveGameBuffer::sub_140585580|14057DDE0|140585580|Treat as SE, loop through regular files first, then small files afterwards and save their count/names|
 |sub_1404B80A0|1404A8090|1404B80A0|Use only regular files in loop, ESLs ignored here in SE for some reason|
-|sub_140585640|14057DF20|140585640|Loads and checks file names. Use handler->files instead of handler->loadedMods
+|sub_140585640|14057DF20|140585640|Loads and checks file names. Use handler->files instead of handler->loadedMods|
 
 # Specific function discussion
 
