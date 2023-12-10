@@ -49,6 +49,7 @@ Functions we should modify:
 |TESFile * TESFile::FUN_14017f2d0 (TESFile * param_1, undefined4 param_2)|14017f2d0|14018f060|Copies a_this_00->SmallFileCompileIndex_47A = param_1->SmallFileCompileIndex_47A in SSE
 |BSTArrayHeapAllocator * TESFile::FUN_14017b000 (TESFile * param_1, longlong param_2)|14017b000|14018aeb0|Sets ESL record flag
 |undefined8 FUN_140c2c0c0 (void)|140c2c2bf|140c71186|Loads Plugins from plugins.txt. Needs to also add .esl
+|sub_14052D230|140536330|14052D230|Add ".ESL" check in addition to ESP/ESM
 
 # Specific function discussion
 
