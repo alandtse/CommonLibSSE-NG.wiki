@@ -7,7 +7,7 @@ ESLs are not supported in VR. This is a page to aggregate data for VR for any at
 [Want to help?](https://github.com/Nightfallstorm/SkyrimVRESL/issues/1)
 
 [AFKMods discussion on ESL/ESP difference](https://www.afkmods.com/index.php?/topic/5079-plugin-files-and-you-esmeslesp/)
-
+[Save game format](https://en.uesp.net/wiki/Skyrim_Mod:Save_File_Format)
 1.5.97 address for `.esl`: `141632ac8`
 
 TESFile->smallFileCompileIndex looks to be just padding in VR. We can treat `TESFile` as the SE version and we likely won't overwrite any actual data
