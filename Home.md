@@ -12,7 +12,7 @@ ESLs are not supported in VR. This is a page to aggregate data for VR for any at
 
 TESFile->smallFileCompileIndex looks to be just padding in VR. We can treat `TESFile` as the SE version and we likely won't overwrite any actual data
 
-TESFile->currentform.formid in (TESFile__ReadFormHeader_14018EAD0) has plugin index equal to master index (ex: "AAA.esp" has Skyrim, Dragonborn as masters. 0 = Skyrim.esm, 1 = Dragonborn.esm, 2 = AAA.esp).
+TESFile->currentform.formid in (TESFile__ReadFormHeader_14018EAD0) has plugin index equal to master index in master list (ex: "AAA.esp" has Skyrim, Dragonborn as masters. 0 = Skyrim.esm, 1 = Dragonborn.esm, 2 = AAA.esp).
 
 Potentially relevant functions:
 
