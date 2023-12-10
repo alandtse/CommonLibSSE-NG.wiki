@@ -35,7 +35,7 @@ Functions we should modify:
 |TESDataHandler::AddFile||14017EFF0|Replace entire function with SSE or near SSE equivalent; uses TESFile::IsESL|
 |sub_1401831F0||1401831F0|ASM replace 0x807-852. Jmp to function to add TESFile the way SSE does (ESP/ESL split)|
 |TESFile::GetCompileIndex_14018C470||14018C470|Seems used for File checking/form ID setting. Fixes uses of this!|
-|TESFile * [TESNPC::GetFaceTint](#tesnpcgetfacetint) (TESNPC * a_this, undefined8 param_2, undefined8 param_3)|1403602b0|14036fb70|Uses TESFile::IsESL, but SSE test looks unused? |
+|TESFile * [TESNPC::GetFaceTint](#tesnpcgetfacetint) (TESNPC * a_this, undefined8 param_2, undefined8 param_3)|1403602b0|14036fb70|Uses TESFile::IsESL, sets bitmask to 0xFFF if ESL, 0xFFFFFF if not ESL |
 |bool [TESNPC::GenerateFaceGenData](#tesnpcgeneratefacegendata) (TESNPC * a_this, undefined8 param_2)|140363210|140372b30|Uses TESFile::IsESL, but similar to GetFaceTint test appears unused?|
 |void FUN_14038dcb0 (longlong param_1, char * param_2, TESForm__VFTable * param_3, TESForm * param_4)|14038dcb0|14039d660|Uses TESFile::IsESL, but SSE test looks unused? |
 |bool TESDataHandler::FUN_1401703f0 (TESDataHandler * a_this, TESFile * a_file, bool a_isFirstPlugin, TESWorldSpace * a_worldspace)|14038dcb0|140180b80|Uses TESFile::AdjustFormIDFileIndex|
