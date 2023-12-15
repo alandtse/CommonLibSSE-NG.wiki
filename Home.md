@@ -2,7 +2,9 @@ Welcome to the CommonLibVR wiki!
 
 # ESL scratchpad
 
-ESLs are not supported in VR. This is a page to aggregate data for VR for any attempts to add it.
+* [SkyrimVRESL](https://github.com/Nightfallstorm/SkyrimVRESL)
+
+ESLs were not supported in VR. This was a page to aggregate data for VR for any attempts to add it. This is left for reference.
 
 [Want to help?](https://github.com/Nightfallstorm/SkyrimVRESL/issues/1)
 
