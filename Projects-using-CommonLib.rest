@@ -1,0 +1,95 @@
+===========================
+Projects using CommonLibSSE
+===========================
+
+Templates
+=========
+
+GitHub supports `template repositories <https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template>`_. These are special repos meant to be forked, renamed, and tinkered. These are a good starting point for a project that wants to build against CommonLibSSE.
+
+.. hint::
+
+   Most projects use CommonLibSSE as a git submodule. To verify the version of CommonLibSSE they use, checking the CommonLibSSE url in their submodule file, for example: `.gitmodules <https://github.com/libxse/commonlibsse-ng-template/blob/15ac15ee045161fb0257bebaf5a943ebdcb1f062/.gitmodules#L3>`_
+
+libxse
+------
+
+https://github.com/libxse/commonlibsse-ng-template
+
+This is a simple setup that uses the `xmake`_ build system. After initializing in-game, it will print a ``"Hello World!"`` into the main SKSE log.
+
+PrismaUI
+--------
+
+https://github.com/PrismaUI-SKSE/example-skse-plugin
+
+This is a setup that uses the `xmake`_ build system, and includes the code to build new user-interface elements for Skyrim, using the `PrismaUI system <https://www.prismaui.dev/getting-started/introduction/>`_.
+
+
+
+Projects
+========
+
+This is a non-comprehensive list of projects that use this version of CommonLibSSE, either the ``ng`` branch or the main ``vr`` branch.
+
+Base Object Swapper, by PowerOfThree
+
+    This is a plugin and framework that allows swapping base forms at runtime, using user-configurable recipes specified in json files. Source available on `GitHub <https://github.com/powerof3/BaseObjectSwapper>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/60805>`_. Last checked: v3.4.1
+
+
+Community Shaders, by doodlum & the community.
+
+    This is a large project; the framework allows replacing the game's shaders with custom ones. Source available on `GitHub <https://github.com/doodlum/skyrim-community-shaders>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/86492>`_. Last checked: v1.4.11
+
+
+Console Plus Plus, by PowerOfThree
+
+    This plugin adds copy & paste functionality for the Skyrim development console, and caches commands between game sessions. Source available on `GitHub <https://github.com/powerof3/ConsolePlusPlus/tree/master>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/79975>`_. Last checked: v1.5.0
+
+
+Crash Logger, by Alan Tse.
+
+    This plugin generates crash logs when the game goes down. Source available on `GitHub <https://github.com/alandtse/CrashLoggerSSE>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/59818>`_. Last checked: v1.20.1
+
+
+Favorite Misc Items, by PowerOfThree
+
+    This plugin allows you to mark as favorite miscellaneous items: books, keys, camping tents. Source available on `GitHub <https://github.com/powerof3/FavoriteMiscItems>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/42750>`_. Last checked: v4.0.0
+
+
+Keyword Item Distributor, by PowerOfThree
+
+    This is a plugin and framework that allows distribution of keywords to items (e.g. weapons, armor, ingestibles), at runtime, using json configuration files. Source available on `GitHub <https://github.com/powerof3/Keyword-Item-Distributor>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/55728>`_. Last checked: v3.4.0
+
+
+Security Overhaul SKSE - Lock Variations, by PowerOfThree, wSkeever, & Kreiste
+
+    This is a plugin and framework that allows replacing the default lock model with others, using the chest or door type to specify a distinct model. Source available on `GitHub <https://github.com/powerof3/LockVariations>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/58224>`_. Last checked: v4.0.0
+
+
+Oxygen Meter 2, by OsmosisWrench
+
+    A fork of PowerOfThree's earlier project by a similar name, this adds an oxygen meter for when the player is underwater. Source available on `GitHub <https://github.com/Osmosis-Wrench/OxygenMeter2>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/64532>`_. Last checked: v1.0.7
+
+
+Papyrus Extender, by PowerOfThree
+
+    This plugin extends Papyrus script functionality, with hundreds of new functions and dozens of new events. Source available on `GitHub <https://github.com/powerof3/PapyrusExtenderSSE>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/22854>`_. Last checked: v6.3.0
+
+
+Prisma UI - Framework, by StarkMP
+
+    This is a framework that allows new user interfaces using HTML5, CSS3 and JavaScript, instead of Flash and ActionScript2. Source available on `GitHub <https://github.com/PrismaUI-SKSE/framework>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/148718>`_. Last checked: v1.3.0
+
+
+Tweaks, by PowerOfThree
+
+    This plugin is a collection of engine bug fixes and tweaks. Source available on `GitHub <https://github.com/powerof3/po3-Tweaks>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/51073>`_. Last checked: v1.15.1
+
+
+Unstack Stolen Items, by Elzar125
+
+    This small plugin separates stolen and non-stolen items into separate inventory stacks. Source available on `GitHub <https://github.com/elzart/UnstackStolenItems>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/170830>`_. Last checked: v1.1
+
+
+.. _xmake: https://xmake.io/guide/introduction.html
