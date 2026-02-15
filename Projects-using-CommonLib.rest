@@ -18,6 +18,7 @@ https://github.com/libxse/commonlibsse-ng-template
 
 This is a simple setup that uses the `xmake`_ build system. After initializing in-game, it will print a ``"Hello World!"`` into the main SKSE log.
 
+
 PrismaUI
 --------
 
@@ -30,26 +31,43 @@ This is a setup that uses the `xmake`_ build system, and includes the code to bu
 Projects
 ========
 
-This is a non-comprehensive list of projects that use this version of CommonLibSSE, either the ``ng`` branch or the main ``vr`` branch.
+This version of CommonLibSSE supports targeting multiple versions of the Skyrim Special Edition executable; for that, use the ``ng`` branch, as described in the readme. Alternatively, this repo can be used to target specifically builds of Skyrim Virtual Reality; for that, use the ``vr`` branch.
 
-Base Object Swapper, by PowerOfThree
 
-    This is a plugin and framework that allows swapping base forms at runtime, using user-configurable recipes specified in json files. Source available on `GitHub <https://github.com/powerof3/BaseObjectSwapper>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/60805>`_. Last checked: v3.4.1
-
+Skyrim Special Edition "next generation" (SSE-NG)
+-------------------------------------------------
 
 Community Shaders, by doodlum & the community.
 
     This is a large project; the framework allows replacing the game's shaders with custom ones. Source available on `GitHub <https://github.com/doodlum/skyrim-community-shaders>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/86492>`_. Last checked: v1.4.11
 
 
-Console Plus Plus, by PowerOfThree
-
-    This plugin adds copy & paste functionality for the Skyrim development console, and caches commands between game sessions. Source available on `GitHub <https://github.com/powerof3/ConsolePlusPlus/tree/master>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/79975>`_. Last checked: v1.5.0
-
-
 Crash Logger, by Alan Tse.
 
     This plugin generates crash logs when the game goes down. Source available on `GitHub <https://github.com/alandtse/CrashLoggerSSE>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/59818>`_. Last checked: v1.20.1
+
+
+Prisma UI - Framework, by StarkMP
+
+    This is a framework that allows new user interfaces using HTML5, CSS3 and JavaScript, instead of Flash and ActionScript2. Source available on `GitHub <https://github.com/PrismaUI-SKSE/framework>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/148718>`_. Last checked: v1.3.0
+
+
+Unstack Stolen Items, by Elzar125
+
+    This small plugin separates stolen and non-stolen items into separate inventory stacks. Source available on `GitHub <https://github.com/elzart/UnstackStolenItems>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/170830>`_. Last checked: v1.1
+
+
+Skyrim Virtual Reality (VR)
+---------------------------
+
+Base Object Swapper, by PowerOfThree
+
+    This is a plugin and framework that allows swapping base forms at runtime, using user-configurable recipes specified in json files. Source available on `GitHub <https://github.com/powerof3/BaseObjectSwapper>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/60805>`_. Last checked: v3.4.1
+
+
+Console Plus Plus, by PowerOfThree
+
+    This plugin adds copy & paste functionality for the Skyrim development console, and caches commands between game sessions. Source available on `GitHub <https://github.com/powerof3/ConsolePlusPlus/tree/master>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/79975>`_. Last checked: v1.5.0
 
 
 Favorite Misc Items, by PowerOfThree
@@ -77,19 +95,9 @@ Papyrus Extender, by PowerOfThree
     This plugin extends Papyrus script functionality, with hundreds of new functions and dozens of new events. Source available on `GitHub <https://github.com/powerof3/PapyrusExtenderSSE>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/22854>`_. Last checked: v6.3.0
 
 
-Prisma UI - Framework, by StarkMP
-
-    This is a framework that allows new user interfaces using HTML5, CSS3 and JavaScript, instead of Flash and ActionScript2. Source available on `GitHub <https://github.com/PrismaUI-SKSE/framework>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/148718>`_. Last checked: v1.3.0
-
-
 Tweaks, by PowerOfThree
 
     This plugin is a collection of engine bug fixes and tweaks. Source available on `GitHub <https://github.com/powerof3/po3-Tweaks>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/51073>`_. Last checked: v1.15.1
-
-
-Unstack Stolen Items, by Elzar125
-
-    This small plugin separates stolen and non-stolen items into separate inventory stacks. Source available on `GitHub <https://github.com/elzart/UnstackStolenItems>`_, and build on `Nexus Mods <https://www.nexusmods.com/skyrimspecialedition/mods/170830>`_. Last checked: v1.1
 
 
 .. _xmake: https://xmake.io/guide/introduction.html
