@@ -1,7 +1,4 @@
-===========================
-Projects using CommonLibSSE
-===========================
-
+=========
 Templates
 =========
 
@@ -27,7 +24,11 @@ https://github.com/PrismaUI-SKSE/example-skse-plugin
 This is a setup that uses the `xmake`_ build system, and includes the code to build new user-interface elements for Skyrim, using the `PrismaUI system <https://www.prismaui.dev/getting-started/introduction/>`_.
 
 
+.. tip::
 
+   To get `xmake`_, `Visual Studio code <https://code.visualstudio.com/>`_, and `Intellisence <https://code.visualstudio.com/docs/cpp/configure-intellisense>`_ to cooperate, see `xmake's documentation <https://xmake.io/guide/extensions/ide-integration-plugins.html#intellisense>`_ for some manual configuration details.
+
+========
 Projects
 ========
 
